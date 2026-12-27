@@ -1,6 +1,5 @@
-$ curl -s https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/14844
+$ curl -L https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/14844
 {
-  "url": "https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/14844",
   "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/14844",
   "number": 14844,
   "state": "open",
@@ -12,6 +11,12 @@ $ curl -s https://api.github.com/repos/ibm-developer-skills-network/mcino-Introd
     "ref": "bug-fix-typo",
     "repo": {
       "full_name": "ttt002829-ui/mcino-Introduction-to-Git-and-GitHub"
+    }
+  },
+  "base": {
+    "ref": "main",
+    "repo": {
+      "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
     }
   }
 }

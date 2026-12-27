@@ -1,12 +1,12 @@
-$ curl -s https://api.github.com/repos/ttt002829-ui/mcino-Introduction-to-Git-and-GitHub
-{
-  "name": "mcino-Introduction-to-Git-and-GitHub",
-  "full_name": "ttt002829-ui/mcino-Introduction-to-Git-and-GitHub",
-  "private": false,
-  "html_url": "https://github.com/ttt002829-ui/mcino-Introduction-to-Git-and-GitHub",
-  "description": "Introduction-to-Git-and-GitHub",
-  "fork": true,
-  "owner": {
-    "login": "ttt002829-ui"
+$ curl -L https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/forks
+[
+  {
+    "name": "mcino-Introduction-to-Git-and-GitHub",
+    "full_name": "ttt002829-ui/mcino-Introduction-to-Git-and-GitHub",
+    "html_url": "https://github.com/ttt002829-ui/mcino-Introduction-to-Git-and-GitHub",
+    "fork": true,
+    "owner": {
+      "login": "ttt002829-ui"
+    }
   }
-}
+]
