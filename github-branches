@@ -1,0 +1,6 @@
+$ git branch -a -vv
+  bug-fix-typo                90e2291 [origin/bug-fix-typo] Fix typo in README
+* main                        90e2291 [origin/main] Fix typo in README
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 90e2291 Fix typo in README
+  remotes/origin/main         90e2291 Fix typo in README
